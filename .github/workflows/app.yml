@@ -43,7 +43,7 @@ jobs:
           cd app/android
           M=app/src/main/AndroidManifest.xml
           sed -i 's#<activity#<activity android:screenOrientation="sensorLandscape"#' $M
-          grep -q 'screenOrientation="portrait"' $M
+          grep -q 'screenOrientation="sensorLandscape"' $M
           rm -rf app/src/main/res/mipmap-anydpi-v26
           for n in mdpi hdpi xhdpi xxhdpi xxxhdpi; do
             cp ../../icone/android/$n.png app/src/main/res/mipmap-$n/ic_launcher.png
