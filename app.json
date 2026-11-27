@@ -1,0 +1,20 @@
+{
+ "nome": "Trasloco in due",
+ "fonts": [
+  [
+   "Baloo 2",
+   "baloo-2-latin-500-normal.woff2",
+   500
+  ],
+  [
+   "Baloo 2",
+   "baloo-2-latin-700-normal.woff2",
+   700
+  ],
+  [
+   "Baloo 2",
+   "baloo-2-latin-800-normal.woff2",
+   800
+  ]
+ ]
+}
